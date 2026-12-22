@@ -1,6 +1,9 @@
-MChair 1.0.1 ties the app into TorusApps.com.
+MChair 1.0.2
 
-- Settings > About: version with "Developed by Jonathan Jackson", then Website and Check for updates (torusapps.com/mchair/), More apps (torusapps.com), Privacy policy (torusapps.com/privacy/) and Email (hello@torusapps.com). The app still has no internet access.
-- Android 12+ start-up screen now uses the app's own background colour in light and dark mode, flowing straight into its own opening screen.
+- Repeating appointments ask you to choose before anything is cancelled, and the booking editor keeps your draft.
+- Durations, travel and skin-test deadlines are worked out correctly, and duplicate bookings are flagged.
+- Calendar sharing asks for a calendar and a privacy choice first.
+- Payments accept a point or a comma and track what has been paid, and past mileage no longer changes.
+- Backups are read back before they count, and the PIN pad fits landscape screens.
 
 Installs over the earlier version and keeps everything.
